@@ -64,13 +64,14 @@ It’s a complete, asynchronous system demonstrating expertise in:
 
 ## 📂 Project Structure
 
+```
 axie-discord-bot/
 │
 ├── main.py # Discord bot logic, async API handling, and database operations
 ├── dict.py # GraphQL queries, Axie gene mappings, and validation utilities
 ├── requirements.txt
 └── README.md
-
+```
 
 ### 🔍 `dict.py` Highlights
 - Contains comprehensive **Axie gene dictionaries** (`binarytraits`, `nametraits`)
