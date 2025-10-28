@@ -145,12 +145,15 @@ Now, the bot continuously queries the Axie Infinity GraphQL API, analyzes geneti
 ✅ API Engineering
 - Developed dynamic GraphQL query builders for flexible API calls.
 - Managed asynchronous requests with aiohttp to handle large-scale API polling efficiently.
+  
 ✅ Data Engineering & Analysis
 - Converted raw API gene data into meaningful, human-readable trait combinations.
 - Implemented filtering logic for complex genetic conditions (dominant/recessive traits).
+  
 ✅ Automation & Backend Systems
 - Continuous marketplace monitoring using background loops and async tasks.
 - Database-backed alert configurations and user state management.
+  
 ✅ Communication System Design
 - Implemented an event-driven Discord interface for user interaction.
 - Supports multiple concurrent users, each with their own build profiles.
